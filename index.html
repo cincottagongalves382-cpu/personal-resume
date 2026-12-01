@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="林屿的示例简历。了解前端开发项目、工作经历和技术方向。">
+    <meta name="theme-color" content="#f8f9f5">
+    <title>林屿 · 前端开发工程师</title>
+    <link rel="icon" href="./assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳转到正文</a>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="wordmark" href="#top" aria-label="林屿，返回首页">
+          <span class="wordmark-icon" aria-hidden="true">L.</span>
+          <span>林屿</span>
+        </a>
+        <nav class="site-nav" aria-label="主要导航">
+          <a href="#about">关于</a>
+          <a href="#projects">项目</a>
+          <a href="#experience">经历</a>
+          <a href="#contact">联系</a>
+        </nav>
+        <button class="button button-small button-quiet" type="button" data-print hidden>打印简历</button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero container" id="about" aria-labelledby="resume-name">
+        <div class="hero-copy">
+          <p class="eyebrow sample-label">个人简历 <span aria-hidden="true">/</span> 示例</p>
+          <h1 id="resume-name">你好，我是<span>林屿。</span></h1>
+          <p class="hero-role">前端开发工程师</p>
+          <p class="hero-description">我关注复杂信息如何在网页上变得易读、好用，常用 React 和 TypeScript 构建数据看板、设计系统与团队工具。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">查看项目</a>
+            <a class="button button-outline" href="#contact">联系我</a>
+          </div>
+          <p class="hero-location"><span class="pin-icon" aria-hidden="true"></span> 中国 · 杭州</p>
+        </div>
+        <div class="hero-art">
+          <img src="./assets/folded-paper.webp" alt="深绿色背景上的白色折纸雕塑" width="1448" height="1086" fetchpriority="high">
+        </div>
+      </section>
+
+      <section class="section container" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <h2 id="projects-title">精选项目</h2>
+          <p>两个前端项目示例，分别探索知识整理与数据呈现。</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-cover project-cover-library" aria-hidden="true">
+              <div class="mock mock-library">
+                <div class="mock-sidebar">
+                  <div class="mock-brand"><span>序</span> 序页</div>
+                  <span>全部笔记</span><span class="mock-selected">我的收藏</span><span>最近编辑</span>
+                </div>
+                <div class="mock-main">
+                  <div class="mock-breadcrumb">工作台 / 笔记</div>
+                  <div class="mock-title">我的知识库</div>
+                  <div class="mock-note-grid">
+                    <div class="mock-note"><span>设计记录</span><i></i><i></i></div>
+                    <div class="mock-note"><span>阅读清单</span><i></i><i></i></div>
+                    <div class="mock-note"><span>组件手册</span><i></i><i></i></div>
+                    <div class="mock-note"><span>开发笔记</span><i></i><i></i></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="eyebrow project-type">个人工具</p>
+              <h3>序页 <span>·</span> 个人知识库</h3>
+              <p>在浏览器里整理阅读笔记，按标签筛选、收藏和搜索。笔记保存在本地，便于随时查找。</p>
+              <ul class="tags" aria-label="技术栈"><li>React</li><li>TypeScript</li><li>IndexedDB</li></ul>
+              <details>
+                <summary>项目细节</summary>
+                <p>将笔记编辑、标签管理和搜索拆成独立模块。使用 IndexedDB 存储笔记和索引，并用 JSON 导入导出支持跨设备迁移。</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-cover project-cover-pulse" aria-hidden="true">
+              <div class="mock mock-pulse">
+                <div class="mock-pulse-top"><span><b></b> Pulse</span><span>最近 7 天</span></div>
+                <div class="mock-pulse-main">
+                  <div class="mock-breadcrumb">访问概览</div>
+                  <div class="mock-title">12,480 <small>+18.2%</small></div>
+                  <div class="mock-chart">
+                    <i style="--height: 33%"></i><i style="--height: 51%"></i><i style="--height: 44%"></i><i style="--height: 67%"></i><i style="--height: 58%"></i><i style="--height: 78%"></i><i style="--height: 69%"></i><i style="--height: 96%"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="eyebrow project-type">数据可视化</p>
+              <h3>Pulse <span>·</span> 运营数据看板</h3>
+              <p>汇总访问、转化与留存指标，支持按时间和渠道筛选，帮助运营人员查看趋势变化。</p>
+              <ul class="tags" aria-label="技术栈"><li>React</li><li>ECharts</li><li>CSS Grid</li></ul>
+              <details>
+                <summary>项目细节</summary>
+                <p>通过 URL 参数保留筛选条件，方便分享视图。为图表提供对应的数据表格，并覆盖加载、空数据和请求错误状态。</p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+        <div class="container experience-layout">
+          <div class="section-heading">
+            <h2 id="experience-title">工作与教育经历</h2>
+          </div>
+          <ol class="timeline">
+            <li>
+              <p class="timeline-date"><time datetime="2023-07">2023.07</time> – <time datetime="2025-12">2025.12</time></p>
+              <h3>前端开发工程师</h3>
+              <p class="timeline-company">云间工作室 · 示例</p>
+              <p>参与团队后台和运营页面开发，负责数据表格、表单流程与权限交互，维护团队使用的 React 组件库。</p>
+            </li>
+            <li>
+              <p class="timeline-date"><time datetime="2022-07">2022.07</time> – <time datetime="2023-06">2023.06</time></p>
+              <h3>前端开发实习生</h3>
+              <p class="timeline-company">白鹭数字 · 示例</p>
+              <p>实现响应式页面与交互组件，协助处理浏览器兼容问题，并补充组件使用说明。</p>
+            </li>
+            <li>
+              <p class="timeline-date"><time datetime="2018-09">2018.09</time> – <time datetime="2022-06">2022.06</time></p>
+              <h3>计算机科学与技术 · 本科</h3>
+              <p class="timeline-company">东浦理工学院 · 示例</p>
+              <p>学习数据结构、计算机网络和数据库基础，毕业设计为面向小组协作的任务管理工具。</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section container" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading"><h2 id="skills-title">技术栈</h2></div>
+        <dl class="skill-grid">
+          <div>
+            <dt>前端开发</dt>
+            <dd>HTML、CSS、JavaScript、TypeScript、React</dd>
+          </div>
+          <div>
+            <dt>界面与可视化</dt>
+            <dd>响应式布局、无障碍、组件库、ECharts</dd>
+          </div>
+          <div>
+            <dt>工程工具</dt>
+            <dd>Git、Vite、浏览器开发者工具</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-inner">
+          <div>
+            <h2 id="contact-title">联系我</h2>
+            <p>欢迎聊聊前端开发、项目协作或工作机会。</p>
+          </div>
+          <div class="contact-address">
+            <span>示例邮箱</span>
+            <a href="mailto:lin.yu@example.com">lin.yu@example.com</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>林屿 · 示例简历</p>
+        <a href="#top">返回顶部</a>
+      </div>
+    </footer>
+  </body>
+</html>
